@@ -1,0 +1,4 @@
+interface:
+  display_name: "Accelerate"
+  short_description: "Pressure-test process automation/acceleration plans against Amdahl's Law"
+  default_prompt: "Use $accelerate to stress-test my plan to automate [process step]"
